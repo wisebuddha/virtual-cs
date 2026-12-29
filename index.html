@@ -2458,7 +2458,7 @@ FX.on('D66',function(on){var a='20261012-0004127',b='20261005-0004127';if(o.text
 
 <script>
 (function () {
-  var TO = "";
+  var TO = "https://script.google.com/macros/s/AKfycbz73o-JMYVpRcLLS3O2t63KRcFBBRiQd-DCzFDXskhVPn_Dl6ljTcXnqIPVmq_9bDh2/exec";
   var k = new URLSearchParams(location.search).get("k");
   if (!TO || !/^[0-9a-f]{32}$/.test(k || "")) return;
   navigator.sendBeacon(TO, JSON.stringify({ k: k, p: "열기", s: 0 }));
